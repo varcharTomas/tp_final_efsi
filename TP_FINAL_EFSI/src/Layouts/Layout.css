@@ -1,0 +1,32 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.layout.light {
+  background-color: #f9f9f9;
+  color: #222;
+}
+
+.layout.dark {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+.content-wrapper {
+  display: flex;
+  flex: 1;
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem;
+  padding-top: 6rem;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: var(--sidebar-bg);
+}
